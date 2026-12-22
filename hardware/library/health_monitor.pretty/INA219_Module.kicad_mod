@@ -228,9 +228,9 @@
 		(uuid "02dbcea3-f24c-4319-ad17-d2c4b908d66f")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/INA219_Module.wrl"
+	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/INA219_Module.stpz"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0 0 2.54)
 		)
 		(scale
 			(xyz 1 1 1)

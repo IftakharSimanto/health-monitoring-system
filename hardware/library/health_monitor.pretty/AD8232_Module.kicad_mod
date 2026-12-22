@@ -218,9 +218,9 @@
 		(uuid "9dbe1fe9-e097-4184-a9be-d8eb6494bd23")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/AD8232_Module.wrl"
+	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/AD8232_Module.stpz"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0 0 2.54)
 		)
 		(scale
 			(xyz 1 1 1)

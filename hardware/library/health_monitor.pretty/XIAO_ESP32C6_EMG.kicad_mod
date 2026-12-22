@@ -408,9 +408,9 @@
 		(uuid "1dcc8138-9b26-412a-aab8-172e1a7432dc")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/XIAO_ESP32C6_EMG.wrl"
+	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/XIAO_ESP32C6_EMG.stpz"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0 0 2.54)
 		)
 		(scale
 			(xyz 1 1 1)

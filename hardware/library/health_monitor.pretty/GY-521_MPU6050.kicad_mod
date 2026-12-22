@@ -266,9 +266,9 @@
 		(uuid "5646b001-eaad-4e54-9473-8eb598a3d279")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/GY-521_MPU6050.wrl"
+	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/GY-521_MPU6050.stpz"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0 0 2.54)
 		)
 		(scale
 			(xyz 1 1 1)

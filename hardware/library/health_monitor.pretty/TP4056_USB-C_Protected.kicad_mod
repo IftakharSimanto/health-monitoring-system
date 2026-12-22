@@ -218,9 +218,9 @@
 		(uuid "4765aaa5-4148-4a37-b4ec-33799e8b6155")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/TP4056_USB-C_Protected.wrl"
+	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/TP4056_USB-C_Protected.stpz"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0 0 2.54)
 		)
 		(scale
 			(xyz 1 1 1)

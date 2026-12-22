@@ -189,9 +189,9 @@
 		(uuid "805a50fc-2226-4bf0-8ad3-535e628d95c5")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/MT3608_Module.wrl"
+	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/MT3608_Module.stpz"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0 0 2.54)
 		)
 		(scale
 			(xyz 1 1 1)

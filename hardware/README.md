@@ -20,11 +20,11 @@ See also the [component list](COMPONENTS.md).
 | Wristband | 66 x 47 mm | 2 | 4 x M2 |
 | EMG unit | 37 x 47 mm | 2 | 4 x M2 |
 
-- Ground is poured on both layers and joined with vias. The area under each ESP32 antenna is kept free of copper.
+- Black solder mask with white text. Ground is poured on both layers and joined with a regular grid of vias. The area under each ESP32 antenna is kept free of copper.
 - Track widths are 0.3 mm for signals and 0.6 mm for 3.3 V. Battery and 5 V tracks are 1.2 mm on the pillow and 0.8 mm or more on the two small boards.
 - Modules plug into pin headers. Sensors, batteries and the switch connect through JST plugs at the board edges.
 - All three boards pass KiCad's design rule check with no errors, no unrouted connections and no differences from the schematic. Nobody has built one yet.
-- The symbols, footprints and 3D shapes are in [`library`](library). The module bodies in the 3D pictures are simple stand-ins of about the right size, not exact models. Connectors and resistors use KiCad's own models.
+- The symbols, footprints and 3D shapes are in [`library`](library). The 3D models of the modules were made for this project from KiCad's own chip, connector and header models. They follow the common version of each module, so small parts may sit differently on yours.
 
 ### Check your modules before ordering a PCB
 

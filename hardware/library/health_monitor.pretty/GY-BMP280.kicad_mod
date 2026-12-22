@@ -228,9 +228,9 @@
 		(uuid "592df186-48fd-4975-9426-a0b795e13504")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/GY-BMP280.wrl"
+	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/GY-BMP280.stpz"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0 0 2.54)
 		)
 		(scale
 			(xyz 1 1 1)

@@ -674,9 +674,9 @@
 		(uuid "378a1f50-cd63-43ac-9c1d-47dab3033268")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/ESP32_DevKit_V1_30pin.wrl"
+	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/ESP32_DevKit_V1_30pin.stpz"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0 0 2.54)
 		)
 		(scale
 			(xyz 1 1 1)

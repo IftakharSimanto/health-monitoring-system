@@ -88,13 +88,15 @@ Cross-origin requests are allowed, so a web app can read the data directly.
 
 ![Pillow PCB, 3D view](images/pillow-pcb-3d.png)
 
+![Pillow PCB, top view](images/pillow-pcb-3d-top.png)
+
 **2D layout**
 
 ![Pillow PCB, 2D layout with dimensions](images/pillow-pcb-layout.svg)
 
-**Routing** (red: top copper, blue: bottom copper, ground pour hidden)
+**Routing** (KiCad layer colours. Red: top copper, blue: bottom copper, with the ground pour, pads and net names)
 
-![Pillow PCB routing](images/pillow-pcb-routing.svg)
+![Pillow PCB routing](images/pillow-pcb-routing.png)
 
 **Bottom side**
 
@@ -110,13 +112,15 @@ Cross-origin requests are allowed, so a web app can read the data directly.
 
 ![Wristband PCB, 3D view](images/wristband-pcb-3d.png)
 
+![Wristband PCB, top view](images/wristband-pcb-3d-top.png)
+
 **2D layout**
 
 ![Wristband PCB, 2D layout with dimensions](images/wristband-pcb-layout.svg)
 
-**Routing** (red: top copper, blue: bottom copper, ground pour hidden)
+**Routing** (KiCad layer colours. Red: top copper, blue: bottom copper, with the ground pour, pads and net names)
 
-![Wristband PCB routing](images/wristband-pcb-routing.svg)
+![Wristband PCB routing](images/wristband-pcb-routing.png)
 
 **Bottom side**
 
@@ -132,13 +136,15 @@ Cross-origin requests are allowed, so a web app can read the data directly.
 
 ![EMG unit PCB, 3D view](images/emg_unit-pcb-3d.png)
 
+![EMG unit PCB, top view](images/emg_unit-pcb-3d-top.png)
+
 **2D layout**
 
 ![EMG unit PCB, 2D layout with dimensions](images/emg_unit-pcb-layout.svg)
 
-**Routing** (red: top copper, blue: bottom copper, ground pour hidden)
+**Routing** (KiCad layer colours. Red: top copper, blue: bottom copper, with the ground pour, pads and net names)
 
-![EMG unit PCB routing](images/emg_unit-pcb-routing.svg)
+![EMG unit PCB routing](images/emg_unit-pcb-routing.png)
 
 **Bottom side**
 
@@ -173,4 +179,4 @@ Built together by [IftakharSimanto](https://github.com/IftakharSimanto) and [MdS
 
 Copyright © 2026 Md. Iftakhar Hossain Simanto and MdShahariareMahamud.
 
-The hardware designs in the [`hardware`](hardware) folder are licensed under the [CERN Open Hardware Licence Version 2 - Permissive](LICENSE) (CERN-OHL-P-2.0). You may use, change, make and sell them if you keep the copyright and license notices. They come without any warranty.
+The hardware designs in the [`hardware`](hardware) folder are licensed under the [CERN Open Hardware Licence Version 2 - Permissive](LICENSE) (CERN-OHL-P-2.0). You may use, change, make and sell them if you keep the copyright and license notices. They come without any warranty. The 3D models of the modules contain parts from the KiCad libraries and are licensed under CC-BY-SA 4.0, as described in the [library folder](hardware/library/README.md).
