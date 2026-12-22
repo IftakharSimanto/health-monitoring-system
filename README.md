@@ -1,8 +1,8 @@
 # Multi-Sensor Health Monitoring System
 
-Software for three ESP32 devices that read body signals and show them live on a phone or laptop: a **smart pillow**, a **wristband** and an **EMG muscle unit**. The pillow acts as the hub. It finds the other two over Wi-Fi and serves all three from one dashboard and one JSON API. No cloud or internet connection is needed.
+Three ESP32 devices that read body signals and show them live on a phone or laptop: a **smart pillow**, a **wristband** and an **EMG muscle unit**. The pillow acts as the hub. It finds the other two over Wi-Fi and serves all three from one dashboard and one JSON API. No cloud or internet connection is needed.
 
-This repository describes the software design. **The source code and hardware files are not published here at the moment.**
+This repository contains the **open hardware designs** (schematics, PCB designs, wiring and component list) and a description of the software. The source code is not published here at the moment.
 
 > This is a working prototype, not a medical device.
 
@@ -68,6 +68,38 @@ Cross-origin requests are allowed, so a web app can read the data directly.
 | Pressure | Median and smoothing filter, automatic re-zeroing, centre-of-pressure calculation |
 | Sound | 16 kHz sampling, approximate dB SPL, share of low-frequency energy as a simple snore indicator |
 
+## Hardware
+
+### Schematics and PCB designs
+
+| Device | Schematic | PCB design | KiCad files |
+|---|---|---|---|
+| Smart pillow | [PDF](hardware/pillow/pillow_schematic.pdf) | [PDF](hardware/pillow/pillow_pcb.pdf) | [folder](hardware/pillow) |
+| Wristband | [PDF](hardware/wristband/wristband_schematic.pdf) | [PDF](hardware/wristband/wristband_pcb.pdf) | [folder](hardware/wristband) |
+| EMG unit | [PDF](hardware/emg_unit/emg_unit_schematic.pdf) | [PDF](hardware/emg_unit/emg_unit_pcb.pdf) | [folder](hardware/emg_unit) |
+
+[Wiring tables](hardware/README.md) · [Component list](hardware/COMPONENTS.md)
+
+**The PCBs are designs only and have not been manufactured.** The working prototypes are hand-soldered on perfboard.
+
+#### Smart pillow
+
+![Pillow schematic](images/pillow-schematic.svg)
+![Pillow PCB layout](images/pillow-pcb-layout.svg)
+![Pillow PCB render](images/pillow-pcb-render.png)
+
+#### Wristband
+
+![Wristband schematic](images/wristband-schematic.svg)
+![Wristband PCB layout](images/wristband-pcb-layout.svg)
+![Wristband PCB render](images/wristband-pcb-render.png)
+
+#### EMG unit
+
+![EMG unit schematic](images/emg_unit-schematic.svg)
+![EMG unit PCB layout](images/emg_unit-pcb-layout.svg)
+![EMG unit PCB render](images/emg_unit-pcb-render.png)
+
 ## Software challenges
 
 | Problem | Cause | Fix |
@@ -83,4 +115,14 @@ Cross-origin requests are allowed, so a web app can read the data directly.
 
 ## Built with
 
-ESP32, Arduino C++, FreeRTOS, HTML, CSS, JavaScript, REST, Server-Sent Events, mDNS
+ESP32, KiCad, Arduino C++, FreeRTOS, HTML, CSS, JavaScript, REST, Server-Sent Events, mDNS
+
+## Contributors
+
+Built together by [IftakharSimanto](https://github.com/IftakharSimanto) and [MdShahariareMahamud](https://github.com/MdShahariareMahamud).
+
+## License
+
+Copyright © 2026 Md. Iftakhar Hossain Simanto and MdShahariareMahamud.
+
+The hardware designs in the [`hardware`](hardware) folder are licensed under the [CERN Open Hardware Licence Version 2 - Permissive](LICENSE) (CERN-OHL-P-2.0). You may use, change, make and sell them if you keep the copyright and license notices. They come without any warranty.
