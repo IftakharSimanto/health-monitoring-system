@@ -6,10 +6,6 @@ This repository contains the **open hardware designs** (schematics, PCB designs,
 
 > This is a working prototype, not a medical device.
 
-<img src="images/dashboard-phone.jpg" alt="Live wristband dashboard on a phone" width="300">
-
-*Live wristband dashboard on a phone.*
-
 <img src="images/dashboard-hub.png" alt="Pillow hub dashboard showing the pillow, wristband and EMG unit" width="800">
 
 *Pillow hub dashboard showing all three devices live on one page.*
