@@ -1,0 +1,232 @@
+(footprint "TP4056_USB-C_Protected"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "TP4056 USB-C charger with battery protection")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "34ecc248-3cc0-4a4f-9ba2-520de07dcb81")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+			)
+		)
+	)
+	(property "Value" "TP4056_USB-C_Protected"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(uuid "15e625a6-d6d6-4d9a-9fec-ab61d319ce27")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.13)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "433adef8-ac36-43ea-9cd5-3d91dcf785b6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bcfb6028-71c4-4c3b-a3d7-1df5a1fc4a07")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -13.3 -8.5)
+		(end 14 -8.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8372894c-1886-4f79-9e12-7ae83d985a2e")
+	)
+	(fp_line
+		(start 14 -8.5)
+		(end 14 8.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2fb34b65-dbe8-42f8-88c2-4b91ad8d7da4")
+	)
+	(fp_line
+		(start 14 8.5)
+		(end -13.3 8.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1a14d2d4-a3ec-4fbe-8c78-4ad0d62b0d4c")
+	)
+	(fp_rect
+		(start -14.2 -8.7)
+		(end 14.2 8.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "6ac9a751-d405-4176-8c34-90dc16ecacb7")
+	)
+	(fp_rect
+		(start -14 -8.5)
+		(end 14 8.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "02832dd8-1f8a-47c1-bbb4-2ac631e6aae6")
+	)
+	(fp_text user "IN+"
+		(at -8.83 -7 0)
+		(layer "F.SilkS")
+		(uuid "e5a2e762-f544-4ba7-bc12-8833dbad38a7")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "IN-"
+		(at -8.83 7 0)
+		(layer "F.SilkS")
+		(uuid "e71b49a0-036e-41e6-b69b-5dd424dbfc99")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "OUT+"
+		(at 8.99 -7 0)
+		(layer "F.SilkS")
+		(uuid "c07a49fe-7761-495a-83f9-16c6e2302358")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "OUT-"
+		(at 8.99 7.1 0)
+		(layer "F.SilkS")
+		(uuid "82708e27-a29d-469a-841d-2780dbf50a61")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "B+"
+		(at 9.67 -3.8 0)
+		(layer "F.SilkS")
+		(uuid "9dc6ef30-ce8a-4e75-aa35-f3c330787bbf")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "B-"
+		(at 9.67 3.9 0)
+		(layer "F.SilkS")
+		(uuid "2bd3de48-3a38-4adb-983a-a82aeb80be36")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "" thru_hole circle
+		(at -11.2 -7)
+		(size 2.2 2.2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3cd4ba54-51d1-4243-9804-3623de1e3486")
+	)
+	(pad "" thru_hole circle
+		(at -11.2 7)
+		(size 2.2 2.2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "49faf064-dd87-479a-af90-03eedeb0a91b")
+	)
+	(pad "1" thru_hole roundrect
+		(at 11.7 -3.8)
+		(size 2.2 2.2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.2)
+		(uuid "bfa8da56-1db6-4cf0-9e46-aa60f9352f5b")
+	)
+	(pad "2" thru_hole circle
+		(at 11.7 -7)
+		(size 2.2 2.2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "190dd7d2-b918-4a4c-9ae5-5156b556385c")
+	)
+	(pad "3" thru_hole circle
+		(at 11.7 3.9)
+		(size 2.2 2.2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "26202969-6fcc-4ab7-a411-7e438210d2e2")
+	)
+	(pad "4" thru_hole circle
+		(at 11.7 7.1)
+		(size 2.2 2.2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4765aaa5-4148-4a37-b4ec-33799e8b6155")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/TP4056_USB-C_Protected.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

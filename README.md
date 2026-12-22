@@ -84,21 +84,69 @@ Cross-origin requests are allowed, so a web app can read the data directly.
 
 #### Smart pillow
 
+**3D view**
+
+![Pillow PCB, 3D view](images/pillow-pcb-3d.png)
+
+**2D layout**
+
+![Pillow PCB, 2D layout with dimensions](images/pillow-pcb-layout.svg)
+
+**Routing** (red: top copper, blue: bottom copper, ground pour hidden)
+
+![Pillow PCB routing](images/pillow-pcb-routing.svg)
+
+**Bottom side**
+
+![Pillow PCB, bottom side](images/pillow-pcb-3d-bottom.png)
+
+**Schematic**
+
 ![Pillow schematic](images/pillow-schematic.svg)
-![Pillow PCB layout](images/pillow-pcb-layout.svg)
-![Pillow PCB render](images/pillow-pcb-render.png)
 
 #### Wristband
 
+**3D view**
+
+![Wristband PCB, 3D view](images/wristband-pcb-3d.png)
+
+**2D layout**
+
+![Wristband PCB, 2D layout with dimensions](images/wristband-pcb-layout.svg)
+
+**Routing** (red: top copper, blue: bottom copper, ground pour hidden)
+
+![Wristband PCB routing](images/wristband-pcb-routing.svg)
+
+**Bottom side**
+
+![Wristband PCB, bottom side](images/wristband-pcb-3d-bottom.png)
+
+**Schematic**
+
 ![Wristband schematic](images/wristband-schematic.svg)
-![Wristband PCB layout](images/wristband-pcb-layout.svg)
-![Wristband PCB render](images/wristband-pcb-render.png)
 
 #### EMG unit
 
+**3D view**
+
+![EMG unit PCB, 3D view](images/emg_unit-pcb-3d.png)
+
+**2D layout**
+
+![EMG unit PCB, 2D layout with dimensions](images/emg_unit-pcb-layout.svg)
+
+**Routing** (red: top copper, blue: bottom copper, ground pour hidden)
+
+![EMG unit PCB routing](images/emg_unit-pcb-routing.svg)
+
+**Bottom side**
+
+![EMG unit PCB, bottom side](images/emg_unit-pcb-3d-bottom.png)
+
+**Schematic**
+
 ![EMG unit schematic](images/emg_unit-schematic.svg)
-![EMG unit PCB layout](images/emg_unit-pcb-layout.svg)
-![EMG unit PCB render](images/emg_unit-pcb-render.png)
 
 ## Software challenges
 

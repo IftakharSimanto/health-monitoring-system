@@ -1,0 +1,232 @@
+(footprint "AD8232_Module"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "AD8232 ECG module, 1x6 header, electrode jack on the opposite edge")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "61e73bef-4afd-4d81-87a0-e8fa35950184")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+			)
+		)
+	)
+	(property "Value" "AD8232_Module"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(uuid "2f254e1b-bfd9-485d-b753-2a20e90f7c82")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.13)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0f8952cb-6a25-4d75-9d13-b12f301ddbdb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "49086e17-1169-4a3e-9112-c23891cc7fb8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -17.78 13.97)
+		(end -17.78 -13.27)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "790dd847-6d23-4761-9040-54c6cf49dfb2")
+	)
+	(fp_line
+		(start 17.78 -13.27)
+		(end 17.78 13.97)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1a9cab04-c8a9-40de-a23e-6b78f78ec743")
+	)
+	(fp_line
+		(start 17.78 13.97)
+		(end -17.78 13.97)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ad83ce07-1bc6-4262-b878-555eca896a55")
+	)
+	(fp_rect
+		(start -17.98 -14.17)
+		(end 17.98 14.17)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "23ec7951-1c4b-4af0-a0bc-e807d466ab39")
+	)
+	(fp_rect
+		(start -17.78 -13.97)
+		(end 17.78 13.97)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "bf25c1ac-145e-429d-bfc0-8dab2f8a4a33")
+	)
+	(fp_text user "GND"
+		(at -6.35 10.33 90)
+		(layer "F.SilkS")
+		(uuid "c0eed158-bac6-4a1d-8522-a556212904b4")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "3.3V"
+		(at -3.81 9.99 90)
+		(layer "F.SilkS")
+		(uuid "d30c224b-a23e-485e-b7d0-056308720908")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "OUT"
+		(at -1.27 10.33 90)
+		(layer "F.SilkS")
+		(uuid "ef1751b5-b341-40a5-b911-0c6f2a67a9d5")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "LO-"
+		(at 1.27 10.33 90)
+		(layer "F.SilkS")
+		(uuid "1ff92eb2-c5ad-4942-9db9-bf06d3cdbd08")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "LO+"
+		(at 3.81 10.33 90)
+		(layer "F.SilkS")
+		(uuid "b0f21563-ef88-46d2-8804-e8e3a8cf4407")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "SDN"
+		(at 6.35 10.33 90)
+		(layer "F.SilkS")
+		(uuid "9e981bf1-6924-46c4-b094-5525c7bfca72")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at -1.27 12.7)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.2)
+		(uuid "b13e607c-0266-42c0-838d-f2725525be50")
+	)
+	(pad "2" thru_hole circle
+		(at 3.81 12.7)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c469e04b-0453-41cb-9889-e89e7c4b9db3")
+	)
+	(pad "3" thru_hole circle
+		(at 1.27 12.7)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6d5901c1-9c93-40bf-a42f-08072fb5547d")
+	)
+	(pad "4" thru_hole circle
+		(at 6.35 12.7)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "63f58153-5848-45b9-ac44-ea6ffebc662c")
+	)
+	(pad "5" thru_hole circle
+		(at -3.81 12.7)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6dccfae1-ce3d-4b5c-8f3f-3f07bb170d13")
+	)
+	(pad "6" thru_hole circle
+		(at -6.35 12.7)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9dbe1fe9-e097-4184-a9be-d8eb6494bd23")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/AD8232_Module.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,242 @@
+(footprint "GY-BMP280"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "GY-BMP280-3.3 module, 1x6 header")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "aed8e230-fb3b-4fec-941a-6f72c372b4a4")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+			)
+		)
+	)
+	(property "Value" "GY-BMP280"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(uuid "808391ac-373d-4a2c-ba45-a53988cfa4d7")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.13)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f4a7fb09-809a-40b8-a659-fe2797e174cc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d6e9ec12-6e95-46eb-94b2-e173028c1db0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -7.5 -5.75)
+		(end 7.5 -5.75)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2148c533-49ba-4b82-bf70-381ee7772e1e")
+	)
+	(fp_line
+		(start -7.5 5.75)
+		(end -7.5 -5.75)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "de754247-f65b-49ea-a2a2-b9fd21f8cb3b")
+	)
+	(fp_line
+		(start 7.5 -5.75)
+		(end 7.5 5.75)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "34aa5495-c030-498b-9e72-2d2fee3e3fc6")
+	)
+	(fp_line
+		(start 7.5 5.75)
+		(end -7.5 5.75)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ae3dbf9e-fb61-4e72-a2db-7ce68ed286bc")
+	)
+	(fp_rect
+		(start -7.7 -5.95)
+		(end 7.7 5.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "aca09ded-0dc0-4bef-862a-e29fa181199d")
+	)
+	(fp_rect
+		(start -7.5 -5.75)
+		(end 7.5 5.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "59087b18-41ef-4f78-b00c-5ebbe439691a")
+	)
+	(fp_text user "VCC"
+		(at -6.35 -2.08 90)
+		(layer "F.SilkS")
+		(uuid "d85a2f53-a469-4ae3-a206-146be4e8a090")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "GND"
+		(at -3.81 -2.08 90)
+		(layer "F.SilkS")
+		(uuid "2b5e343d-eab5-4250-b428-d544e4ad1bad")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "SCL"
+		(at -1.27 -2.08 90)
+		(layer "F.SilkS")
+		(uuid "df379093-8697-4cfe-bbf1-7f8efe46ca91")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "SDA"
+		(at 1.27 -2.08 90)
+		(layer "F.SilkS")
+		(uuid "ff75caac-1bb8-4745-a5d0-1a2f2d8c31b7")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "CSB"
+		(at 3.81 -2.08 90)
+		(layer "F.SilkS")
+		(uuid "68f325c2-63db-4609-9c37-eb092483cafa")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "SDO"
+		(at 6.35 -2.08 90)
+		(layer "F.SilkS")
+		(uuid "792dd837-ec79-43d2-be53-9f2050cb345f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at -6.35 -4.45)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.2)
+		(uuid "8ca220d8-155b-4541-8308-085c1cd7d88a")
+	)
+	(pad "2" thru_hole circle
+		(at -3.81 -4.45)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "86b686f9-6bf3-4bdc-a87e-dbbc8731e419")
+	)
+	(pad "3" thru_hole circle
+		(at -1.27 -4.45)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "41504ceb-78f8-47a3-abf1-cdb3d0cab6b2")
+	)
+	(pad "4" thru_hole circle
+		(at 1.27 -4.45)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4dd0169e-9548-4131-88fc-e9485fa19a48")
+	)
+	(pad "5" thru_hole circle
+		(at 3.81 -4.45)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fe375abd-2989-4167-ac3b-3750014ace12")
+	)
+	(pad "6" thru_hole circle
+		(at 6.35 -4.45)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "592df186-48fd-4975-9426-a0b795e13504")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../library/health_monitor.3dshapes/GY-BMP280.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,4 +1,4 @@
 (sym_lib_table
   (version 7)
-  (lib (name "health_monitor")(type "KiCad")(uri "${KIPRJMOD}/health_monitor.kicad_sym")(options "")(descr "Breakout modules used in the health monitor build"))
+  (lib (name "health_monitor")(type "KiCad")(uri "${KIPRJMOD}/../library/health_monitor.kicad_sym")(options "")(descr "Modules used in the health monitor"))
 )

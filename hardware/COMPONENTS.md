@@ -52,3 +52,16 @@ Parts used in each device, as built.
 ## Shared
 
 Perfboard, pin headers, hook-up wire, JST battery connectors, heat-shrink tubing and solder.
+
+## Extra parts for the PCB versions
+
+The hand-soldered prototypes do not use these. They are only needed to build the [PCB designs](README.md#pcb-designs).
+
+| Part | Pillow | Wristband | EMG unit |
+|---|---|---|---|
+| JST XH connector, 2 pins, vertical | 12 | 1 | 0 |
+| JST XH connector, 3 pins, vertical | 2 | 0 | 0 |
+| JST XH connector, 4 pins, vertical | 0 | 1 | 1 |
+| JST XH connector, 6 pins, vertical | 1 | 0 | 0 |
+| JST PH connector, 2 pins, vertical | 0 | 1 | 1 |
+| Mounting screws | 4 x M3 | 4 x M2 | 4 x M2 |

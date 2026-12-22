@@ -12,11 +12,50 @@ Schematics, PCB designs and wiring for the three devices. Made with KiCad 10. Op
 
 See also the [component list](COMPONENTS.md).
 
-## Before you build a PCB from these files
+## PCB designs
 
-- The boards are single-sided, with copper on the bottom. Red lines on top are jumper wires.
-- Each module is drawn as a labelled pin header. The pin order follows the schematic, **not** the pin order of the real breakout board. Wire each module by pin name, or change the footprint to match your module.
-- The boards pass KiCad's design rule check for clearance and unconnected nets, but nobody has built one yet.
+| Board | Size | Layers | Mounting holes |
+|---|---|---|---|
+| Smart pillow | 104 x 97 mm | 2 | 4 x M3 |
+| Wristband | 66 x 47 mm | 2 | 4 x M2 |
+| EMG unit | 37 x 47 mm | 2 | 4 x M2 |
+
+- Ground is poured on both layers and joined with vias. The area under each ESP32 antenna is kept free of copper.
+- Track widths are 0.3 mm for signals and 0.6 mm for 3.3 V. Battery and 5 V tracks are 1.2 mm on the pillow and 0.8 mm or more on the two small boards.
+- Modules plug into pin headers. Sensors, batteries and the switch connect through JST plugs at the board edges.
+- All three boards pass KiCad's design rule check with no errors, no unrouted connections and no differences from the schematic. Nobody has built one yet.
+- The symbols, footprints and 3D shapes are in [`library`](library). The module bodies in the 3D pictures are simple stand-ins of about the right size, not exact models. Connectors and resistors use KiCad's own models.
+
+### Check your modules before ordering a PCB
+
+Breakout boards with the same name are sold in different layouts. Compare the pin order and hole spacing of your modules with the footprints first:
+
+| Module | Layout used here |
+|---|---|
+| ESP32 DevKit V1 | 30 pins, rows 25.4 mm apart |
+| AD8232 | SparkFun layout |
+| TP4056 | USB-C version with battery protection |
+| MT3608, INA219, ADS1115, GY-521, GY-BMP280 | common blue or purple breakout boards |
+
+### Connector pins
+
+Pin 1 is the square pad.
+
+| Board | Connector | Type | Pins, starting at pin 1 |
+|---|---|---|---|
+| Pillow | P1 to P8, pressure sensors | JST XH, 2 pins | signal, 3V3 |
+| | U6 and U7, DS18B20 | JST XH, 3 pins | DATA, VDD, GND |
+| | TH1, battery NTC | JST XH, 2 pins | signal, GND |
+| | J1, INMP441 | JST XH, 6 pins | SCK, WS, SD, VDD, GND, L/R |
+| | BT1 and BT2, 18650 cells | JST XH, 2 pins | +, - |
+| | SW1, power switch | JST XH, 2 pins | to MT3608 VIN+, from TP4056 OUT+ |
+| Wristband | J1, MAX30102 | JST XH, 4 pins | VIN, GND, SCL, SDA |
+| | J2, skin electrodes | JST XH, 2 pins | electrode 2 (signal), electrode 1 (3V3) |
+| | BT1, LiPo | JST PH, 2 pins | +, - |
+| EMG unit | J1, MyoWare 2.0 | JST XH, 4 pins | VIN, GND, ENV, RAW |
+| | BT1, LiPo | JST PH, 2 pins | +, - |
+
+Battery plugs are not always wired the same way. Check + and - before plugging one in.
 
 ## Wiring: smart pillow (ESP32 DevKit, WROOM-32)
 
@@ -27,7 +66,7 @@ See also the [component list](COMPONENTS.md).
 | AD8232 ECG | OUTPUT | VP (GPIO36) |
 | | LO+ / LO- | RX2 (GPIO16) / TX2 (GPIO17) |
 | | SDN | D23 |
-| | RA / LA / RL | ECG- / ECG+ / reference electrode |
+| | electrode cable | plugs into the jack on the AD8232 module |
 | INMP441 microphone | SCK / WS / SD | D27 / D26 / D19 |
 | | L/R | GND |
 | 2 x DS18B20 | DATA | D25, with one 4.7 kΩ resistor to 3V3 |
@@ -66,6 +105,10 @@ See also the [component list](COMPONENTS.md).
 - **Electrodes:** MID and END on the muscle along the fibres, REF on bone or a non-muscle area.
 
 ## Safety
+
+- Set the MT3608 to 5.0 V before the ESP32 is connected.
+- Turn the pillow's power switch off before connecting the ESP32 to USB.
+- On the wristband and EMG unit, use only one USB port at a time: the XIAO or the charger.
 
 When ECG or EMG electrodes are on a person, run the device from its battery only. Never connect a charger, or a laptop that is plugged into the wall, while the electrodes are attached.
 
