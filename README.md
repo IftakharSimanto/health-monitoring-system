@@ -10,6 +10,10 @@ This repository contains the **open hardware designs** (schematics, PCB designs,
 
 *Live wristband dashboard on a phone.*
 
+<img src="images/dashboard-hub.png" alt="Pillow hub dashboard showing the pillow, wristband and EMG unit" width="800">
+
+*Pillow hub dashboard showing all three devices live on one page.*
+
 ## Features
 
 - **ECG:** live filtered waveform, beat detection and signal quality
